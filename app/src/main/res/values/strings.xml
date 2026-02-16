@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Mobile_App_Project</string>
+    <string name="Mood_history">Mood History</string>
+    <string name="Edit_Mood">Edit Mood</string>
+    <string name="title_add_mood_entry">Add Mood Entry</string>
+    <string name="hint_write_note">Write your note...</string>
+    <string name="btn_save_mood">Save Mood</string>
+    <string name="btn_edit_mood">Edit Mood</string>
+    <string name="btn_view_history">View History</string>
+    <string name="btn_logout">Logout</string>
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="register_text">Don't have an account? Register</string>
+    <string name="register_title">Register</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_register">Register</string>
+    <string name="login_redirect">Already have an account? Login</string>
+
+</resources>

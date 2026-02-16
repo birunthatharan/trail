@@ -1,0 +1,25 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.mobile_app_project">
+
+    <application
+        android:allowBackup="true"
+        android:label="Mobile App Project"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <activity
+            android:name=".project1.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".project1.RegisterActivity"/>
+        <activity android:name=".project1.HomeActivity"/>
+        <activity android:name=".project1.HistoryActivity"/>
+        <activity android:name=".project1.EditMoodActivity"/>
+
+    </application>
+</manifest>
